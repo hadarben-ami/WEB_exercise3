@@ -1,0 +1,68 @@
+body {
+    text-align: center;
+    background-image: url("./images/forest.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    color: white;
+}
+
+hr {
+    color: white;
+}
+
+.animals {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+.myImage {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-style: solid;
+    border-color: white;
+    cursor: pointer;
+}
+
+.myImage:hover {
+    transform: scale(1.2);
+    transition: transform 0.3s ease;
+}
+
+.myImage.active {
+    transform: scale(1.12);
+    border-color: black;
+}
+
+.animal-card {
+    position: relative;
+    width: 150px;
+    height: 150px;
+    margin: auto;
+}
+
+.animal-key {
+    position: absolute;
+    top: 8px;
+    left: 8px;
+
+    background-color: white;
+    color: darkgreen;
+
+    font-size: 22px;
+    font-weight: bold;
+
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 2px solid darkgreen;
+}
